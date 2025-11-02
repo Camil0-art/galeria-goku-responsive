@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: "Montserrat", sans-serif;
+}
+.contenedor{
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+.card{
+  width: 320px;
+  background-color: #4593c7;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: solid 0.5px #97db48;
+  display: inline-block;
+}
+.card img{
+  display: block;
+  max-height: 280px;
+  margin: 16px auto;
+  filter: drop-shadow(2px 0px 8px #515151);
+}
+.card h2{
+  margin-top: 2px;
+  margin-bottom: 8px;
+  color: #41d3d8;
+  text-align: center;
+}
+.card p{
+  font-size: 16px;
+  color: #ac3939;
+  text-align: center;
+}
+
+/*#7 la galería de Goku que se adapte con columnas variables.*/
+
+/* Desktop un maximo para 1 columnas */
+@media (max-width: 1200px) {
+  .contenedor{
+    background-color: rgb(48, 209, 42);
+  }
+
+  .card{
+    background-color: rgb(229, 231, 71);
+    border-radius: 25%;
+  }
+
+  .card img{
+    box-shadow: inset;
+    filter: drop-shadow(5px 5px 5px rgb(204, 50, 50));
+  }
+
+  .card h2{
+    color: rgb(133, 175, 36);
+    background-color: rgb(241, 85, 255);
+    border-radius: 25%;
+  }
+
+  .card p{
+    background-color: rgb(190, 81, 126);
+    border-radius: 25%;
+    color: brown;
+  }
+}
+
+/* Tablet un maximo para 2 columnas */
+@media (max-width: 992px) {
+  .card{
+    background-color: rgb(70, 203, 207);
+  }
+
+  .card img{
+    box-shadow: inset;
+    filter: drop-shadow(5px 5px 5px gold);
+  }
+
+  .card h2{
+    color: rgb(213, 228, 9);
+    background-color: indianred;
+  }
+
+  .card p{
+    background-color: beige;
+  }
+}
+
+/* Móvil un maximo para 1 columnas */
+@media (max-width: 600px) {
+  .contenedor{
+    background-color: antiquewhite;
+  }
+
+  .card{
+    background-color: rgb(52, 185, 74);
+    border-radius: 25%;
+  }
+
+  .card img{
+    box-shadow: inset;
+    filter: drop-shadow(5px 5px 5px rgb(255, 0, 0));
+  }
+
+  .card h2{
+    color: rgb(11, 89, 134);
+    background-color: rgb(99, 75, 185);
+    border-radius: 25%;
+  }
+
+  .card p{
+    background-color: rgb(190, 81, 126);
+    border-radius: 25%;
+    color: brown;
+  }
+}
+.punto8{
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+  .card8{
+  width: 320px;
+  background-color: #66b120;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: solid 0.5px #24a8a8;
+  display: inline-block;
+  }
+  .card8 img{
+  display: block;
+  max-height: 280px;
+  margin: 16px auto;
+  filter: drop-shadow(2px 0px 8px #515151);
+}
+.card8 h2{
+  margin-top: 2px;
+  margin-bottom: 8px;
+  color: #41d3d8;
+  text-align: center;
+}
+.card8 p{
+  font-size: 16px;
+  color: #ac3939;
+  text-align: center;
+}
